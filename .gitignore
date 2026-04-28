@@ -1,0 +1,28 @@
+# Vector DB
+**/chroma_db
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.faiss_index/

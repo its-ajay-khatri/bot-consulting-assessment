@@ -1,0 +1,12 @@
+python-dotenv  
+pydantic
+langchain==1.0.8 
+langchain-community 
+langchain-core 
+langchain-ollama 
+pymongo 
+fastapi 
+uvicorn
+pypdf 
+pytest 
+httpx
