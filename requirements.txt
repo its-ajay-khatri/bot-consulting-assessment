@@ -8,5 +8,4 @@ pymongo
 fastapi 
 uvicorn
 pypdf 
-pytest 
-httpx
+pytest

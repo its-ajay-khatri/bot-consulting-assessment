@@ -6,7 +6,7 @@ from langchain_classic.chains import RetrievalQA
 from langchain_core.prompts import PromptTemplate
 from app.db import conversations_col
 
-# ✅ Init once
+# Init once
 embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
 vectordb = Chroma(
@@ -40,7 +40,7 @@ Answer:
 
 def ingest_document(text, source, conversation_id):
 
-    # print("📄 Indexing for convo: - Injest Document", conversation_id)
+    # print("Indexing for convo: - Injest Document", conversation_id)
     docs = splitter.create_documents(
         [text],
         metadatas=[{
@@ -53,7 +53,7 @@ def ingest_document(text, source, conversation_id):
     
 
 def get_qa_chain(conversation_id, k=4):
-    # print("🔍 Querying for convo: - get_qa_chain", conversation_id)
+    # print("Querying for convo: - get_qa_chain", conversation_id)
     retriever = vectordb.as_retriever(
         search_kwargs={
             "k": k,

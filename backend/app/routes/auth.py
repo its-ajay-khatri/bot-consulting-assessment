@@ -4,7 +4,7 @@ from app.services.auth_service import create_user, authenticate_user
 router = APIRouter()
 
 
-# 🆕 Signup
+# Signup
 @router.post("/signup")
 def signup(payload: dict):
     username = payload.get("username")
@@ -24,7 +24,7 @@ def signup(payload: dict):
     }
 
 
-# 🔑 Login
+# Login
 @router.post("/login")
 def login(payload: dict):
     username = payload.get("username")

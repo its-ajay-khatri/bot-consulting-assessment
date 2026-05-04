@@ -34,7 +34,7 @@ async def upload_document(
 
     ingest_document(text, file.filename, conversation_id)
 
-    # 💾 Step 2: Store metadata in MongoDB (AFTER success)
+    #  Step 2: Store metadata in MongoDB (AFTER success)
     result = conversations_col.update_one(
         {"_id": ObjectId(conversation_id)},
         {
@@ -48,7 +48,7 @@ async def upload_document(
         }
     )
 
-    # print("🧾 Mongo update:", result.modified_count)
+    # print("Mongo update:", result.modified_count)
 
     return {
         "status": "uploaded",
